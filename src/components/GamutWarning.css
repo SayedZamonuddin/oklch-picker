@@ -1,0 +1,22 @@
+.gamut-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: 8px;
+  color: #f59e0b;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.gamut-warning__icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.gamut-warning__text {
+  color: var(--text-secondary);
+}
